@@ -1,0 +1,46 @@
+Join-3129
+Ein webbasiertes Projektmanagement-Tool zur effizienten Organisation von Aufgaben und Teamarbeit.
+
+🚀 Kernfunktionen
+Das Projekt konzentriert sich aktuell auf die folgenden Schwerpunkte:  
+
+Kanbanboard Part 2: Optimierte Visualisierung des Projektfortschritts.  
+
+Task-Management: Erstellen, Bearbeiten und Löschen von Aufgaben.  
+
+Subtasks: Unterstützung für Unteraufgaben zur feingranularen Planung.  
+
+🛠 Voraussetzungen
+Um dieses Projekt lokal zu nutzen, benötigst du:
+
+Einen modernen Webbrowser.
+
+Einen lokalen Webserver (z.B. Live Server Extension in VS Code) oder eine Node.js Umgebung.
+
+📦 Installation & Start
+Repository klonen:
+git clone https://github.com/KKLP110098678/Join-3129.git
+
+cd Join-3129
+    ```
+3.  **Projekt starten:**
+    Öffne die `index.html` direkt in deinem Browser oder starte deinen lokalen Server.
+
+## 💻 Verwendung
+Nach dem Start kannst du:
+1.  Neue Tasks über das Interface hinzufügen.
+2.  Aufgaben per Drag & Drop im Kanbanboard verschieben, um den Status zu ändern.
+3.  Details und Subtasks direkt in der Task-Ansicht verwalten.
+
+## 👥 Team & Rollen
+Das Projekt wird aktiv weiterentwickelt. Zu den beteiligten Entwicklern gehören unter anderem:
+*   **Miguel Garcia** (Entwickler)[cite: 1]
+*   **Daniel Stürmer** (Projektmanagement/Entwicklung)[cite: 1]
+
+## 📄 Lizenz
+Informationen zur Lizenz findest du in der beiliegenden `LICENSE`-Datei (falls vorhanden).
+
+---
+
+### Hinweis für dein Repository:
+Du kannst diesen Text kopieren und in eine Datei namens `README.md` im Hauptverzeichnis deines GitHub-Ordners speichern. Sobald du diese hochlädst, wird sie automatisch formatiert auf deiner Projektseite angezeigt.

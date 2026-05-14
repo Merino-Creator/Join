@@ -1,0 +1,84 @@
+/* Layout */
+main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-evenly;
+    flex: 1;
+    margin-left: 232px;
+    min-height: 0;
+    overflow-y: auto;
+    max-width: calc(1920px - 232px);
+}
+
+#helpContent {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
+    padding: 80px;
+    gap: 32px;
+}
+
+/* Headline */
+.help-headline {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+}
+
+h1 {
+    font-size: 60px;
+}
+
+h2 {
+    font-size: 32px;
+    margin-bottom: 16px;
+    color: #4589FF;
+}
+
+/* Back Arrow */
+.back-arrow {
+    background-color: transparent;
+    border: none;
+}
+
+.back-arrow-img:hover {
+    cursor: pointer;
+    background-color: #D0e1ff;
+    border-radius: 50%;
+    transform: scale(1.1);
+}
+
+/* Content */
+.whats-join {
+    display: flex;
+    flex-direction: column;
+}
+
+.howto-join {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.explanation-point {
+    display: flex;
+    gap: 12px;
+}
+
+.highlight-join {
+    color: #4589FF;
+}
+
+/* Mobile */
+@media (max-width: 1100px) {
+    main {
+        margin-left: 0;
+        margin-bottom: 80px;
+    }
+
+    #helpContent {
+        padding: 40px;
+    }
+}
